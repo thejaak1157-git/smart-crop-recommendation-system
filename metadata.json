@@ -1,0 +1,6 @@
+{
+  "name": "AgroSense — Smart Crop Recommendation System",
+  "description": "Full-stack agricultural decision platform combining soil profiling, testing certificates, geocoding, five-year Open-Meteo historical rainfall analysis, and rule-based crop recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
